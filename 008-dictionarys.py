@@ -12,10 +12,10 @@
 # 2- dict() ==> dict_2 = dict(a=1, b=2, c=3)  ==> dict_2 = {'a': 1, 'b': 2, 'c': 3}
 
 #! DICTIONARY : Dictionaries are used to store data values in key:value pairs.
-# - Sorted (means that the elements have a specific order and this order will not change.)
+# - Insertion ordered since Python 3.7; not automatically sorted.
 #? - Elements cannot repeat, each element is unic
 #  - Elements can be modified (We can change, add or remove elements after the Dictionary is created.)
-#? - keys must be objects of immutable data types.
+#? - keys must be hashable objects.
 #?   Therefore, immutable data types such as tuples, numbers (int, float), booleans (True, False), and strings (str) can be used as dictionary keys.
 #?   Value can use any data type.
 
@@ -252,3 +252,6 @@ dictionary_10 = {
 }
 
 print(len(dictionary_10))  # 4
+
+# A missing key can be handled with get() / Eksik anahtar için get().
+print({'name': 'Ada'}.get('score', 0))
