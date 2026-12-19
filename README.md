@@ -89,6 +89,15 @@ Python 3.12 is the recommended learning environment. Read each lesson before exe
 
 Open the [Python Notes Academy](https://cavusogluercument.github.io/pythonnotes/) for searchable lessons, code previews, progress tracking and a 50-question quiz. GitHub Pages must be configured to publish from the `main` branch `/docs` folder.
 
+## Academy screenshots
+
+The screenshot workflow captures the live GitHub Pages site at desktop and mobile viewport sizes and commits the PNG files here:
+
+- [Desktop screenshot](screenshots/academy-desktop.png)
+- [Mobile screenshot](screenshots/academy-mobile.png)
+
+Screenshots are refreshed automatically after changes under `docs/` once GitHub Pages has deployed.
+
 ## Practice and projects
 
 - [Exercises](exercises/README.md) and [reference solutions](exercises/solutions.py)
