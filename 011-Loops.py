@@ -126,10 +126,10 @@ for a in range(3,15):  # 3 = start, 15 = stop, 1 = default step
               # 13
               # 14
            
-sum = 0
+total = 0
 for y in range(10):
-    sum = sum + y  # sum = sum + y == sum += y
-    print(sum)  # 0
+    total = total + y  # total = total + y == sum += y
+    print(total)  # 0
                 # 1
                 # 3
                 # 6
@@ -210,12 +210,12 @@ tel = [
     {"product_name":"iphone 13 Pro", "product_price": 45000},
 ]
 
-sum = 0
+total = 0
 for t in tel:
     print(t)  # {'product_name': 'iphone 12', 'product_price': 20000}
     print(t["product_name"])  # iphone 12
-    sum += t["product_price"]
-print(sum)  # 125000
+    total += t["product_price"]
+print(total)  # 125000
 
 
 
@@ -270,3 +270,8 @@ while a >= 5:
 
 for k in range(1,100,5):
     pass
+
+# range is a lazy sequence, not a list.
+# enumerate can start counting at 1.
+for index, item in enumerate(['Python', 'SQL'], start=1):
+    print(index, item)
