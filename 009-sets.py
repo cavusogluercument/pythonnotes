@@ -148,7 +148,7 @@ print(set_10)  # {87}
 set_11 = {1, "a","b"}
 
 set_11_pop = set_11.pop()
-print(set_11_pop)  # 1
+print(set_11_pop)  # Arbitrary element; order is not guaranteed.
 
 
 #? update()
@@ -165,3 +165,7 @@ print(set_12)  # {1, 2, '2', 4, ('a', 'b'), 'apple', 'cat', '5'}
 set_13 = {1, "s", 5, True, (2,"can")}
 set_13_len = len(set_13)
 print(set_13_len)  # 4
+
+# Set elements must be hashable; iteration order is not guaranteed.
+# Set elemanları hashable olmalıdır; sıralama garantisi yoktur.
+print(sorted({3, 1, 2}))
