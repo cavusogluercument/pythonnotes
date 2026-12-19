@@ -20,9 +20,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python-version }}
-      - name: Compile modern lessons and projects
+      - name: Compile all lessons and projects
         run: |
-          python -m compileall -q 0{13..30}-*.py exercises projects tests
+          python -m compileall -q 0{01..30}-*.py exercises projects tests
       - name: Run unit tests
         run: python -m unittest discover -s tests -v
       - name: Smoke test modern lessons
