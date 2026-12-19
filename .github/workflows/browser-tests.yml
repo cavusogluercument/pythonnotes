@@ -1,7 +1,7 @@
 name: Academy browser tests
 on:
   push:
-    paths: ['docs/**', 'scripts/browser-smoke.cjs', 'scripts/browser-runtime.cjs', '.github/workflows/browser-tests.yml']
+    paths: ['docs/**', 'scripts/browser-smoke.cjs', 'scripts/browser-runtime.cjs', 'scripts/quest-smoke.cjs', '.github/workflows/browser-tests.yml']
   pull_request:
   workflow_dispatch:
 permissions:
@@ -20,5 +20,6 @@ jobs:
         run: |
           python3 -m http.server 8000 --directory docs > /tmp/academy-server.log 2>&1 &
           for i in {1..20}; do curl -fsS http://127.0.0.1:8000/ >/dev/null && break; sleep 1; done
+          node scripts/quest-smoke.cjs
           node scripts/browser-smoke.cjs
           node scripts/browser-runtime.cjs
