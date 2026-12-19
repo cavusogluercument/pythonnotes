@@ -439,3 +439,12 @@ print(result) # Output: [5, 7, 9]
 my_dict = {'a': 3, 'b': 1, 'c': 2}
 sorted_dict = dict(sorted(my_dict.items(), key=lambda x: x[1]))
 print(sorted_dict) # Output: {'b': 1, 'c': 2, 'a': 
+
+# Type hints document the expected inputs and return value.
+def weighted_grade(midterm: float, final: float, weight: float = 0.4) -> float:
+    """Return the weighted grade; weight must be between zero and one."""
+    if not 0 <= weight <= 1:
+        raise ValueError('Invalid weight')
+    return midterm * weight + final * (1 - weight)
+
+print(weighted_grade(80, 65))
