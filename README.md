@@ -40,6 +40,12 @@ Python 3.12 is the recommended learning environment. Read each lesson before exe
 | 10 | Conditions | [Open](010-conditions.py) |
 | 11 | Loops | [Open](011-Loops.py) |
 | 12 | Functions | [Open](012-functions.py) |
+| 13 | Exceptions | [Open](013-exceptions.py) |
+| 14 | File handling | [Open](014-file_handling.py) |
+| 15 | Modules | [Open](015-modules.py) |
+| 16 | OOP | [Open](016-oop.py) |
+| 17 | Generators | [Open](017-generators.py) |
+| 18 | Decorators | [Open](018-decorators.py) |
 
 | 13 | Exceptions | [Open](013-exceptions.py) |
 | 14 | File handling | [Open](014-file_handling.py) |
@@ -47,6 +53,18 @@ Python 3.12 is the recommended learning environment. Read each lesson before exe
 | 16 | OOP | [Open](016-oop.py) |
 | 17 | Generators | [Open](017-generators.py) |
 | 18 | Decorators | [Open](018-decorators.py) |
+| 19 | Comprehensions | [Open](019-comprehensions.py) |
+| 20 | Functional tools | [Open](020-functional_tools.py) |
+| 21 | Type hints | [Open](021-type_hints.py) |
+| 22 | Regular expressions | [Open](022-regular_expressions.py) |
+| 23 | JSON and CSV | [Open](023-json_csv.py) |
+| 24 | DateTime | [Open](024-datetime.py) |
+| 25 | Logging | [Open](025-logging.py) |
+| 26 | SQLite | [Open](026-sqlite.py) |
+| 27 | REST API | [Open](027-rest_api.py) |
+| 28 | Unit testing | [Open](028-unit_testing.py) |
+| 29 | Async Python | [Open](029-async_python.py) |
+| 30 | Multithreading | [Open](030-multithreading.py) |
 
 ## Learning method / Öğrenme yöntemi
 
