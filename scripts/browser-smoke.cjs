@@ -10,7 +10,7 @@ const assert = require('node:assert/strict');
   await page.goto(base);
   await page.locator('#lessons .lesson').last().waitFor();
   assert.equal(await page.locator('#lessons .lesson').count(),30);
-  await page.locator('#lessons input[type=checkbox]').first().check();
+  await page.getByRole('button',{name:'Mark complete',exact:true}).first().click();
   await page.locator('#search').fill('strings');
   assert.equal(await page.locator('#lessons .lesson').count(),1);
   await page.goto(base+'challenges.html');
