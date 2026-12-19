@@ -1,83 +1,66 @@
-# pythonnotes
+# Python Notes
 
-EN
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white) ![Level](https://img.shields.io/badge/level-beginner-blue)
 
-Python is a high-level, general-purpose programming language with a simple and understandable syntax. It is open source, enriched with various modules and libraries, supports multiple paradigms, and is backed by a large community.
+A bilingual collection of Python programming notes and examples by Ercüment Çavuşoğlu.
 
-Python is a programming language developed by Guido van Rossum in 1991 and has become widely popular. It is used in various fields such as web development, software development, mathematics, and system scripting.
+[English](#english) · [Türkçe](#türkçe) · [Curriculum](#curriculum)
 
-Applications of Python:
+## English
 
-Web Development (Server-Side): Python is employed for creating web applications. Frameworks like Django and Flask are tools used to accelerate and organize the web development process.
+Learn Python fundamentals through numbered source files. Python is a general-purpose language used in automation, web development, scientific computing and machine learning.
 
-Software Development: Due to being a general-purpose language, Python is utilized in many software development projects. Its open-source nature allows numerous developers to contribute, leading to the creation of extensive libraries.
+## Türkçe
 
-Mathematics: Python can be used for mathematical computations, making it a preferred choice in scientific calculations, data analysis, and machine learning.
+Numaralandırılmış kaynak dosyalarıyla Python temellerini öğrenin. Python; otomasyon, web geliştirme, bilimsel hesaplama ve makine öğrenmesinde kullanılan genel amaçlı bir dildir.
 
-System Scripting: Python is suitable for system administration tasks. It is commonly chosen for writing automation scripts or making system modifications.
+## Quick start
 
-Capabilities of Python:
+```bash
+git clone https://github.com/cavusogluercument/pythonnotes.git
+cd pythonnotes
+python --version
+```
 
-Web Application Development: Python has powerful frameworks for developing web applications. Django, in particular, is an ideal solution for large and complex web applications.
+Python 3.12 is the recommended learning environment. Read each lesson before executing it; some examples may require interactive input or illustrate errors. Legacy lessons have not yet been runtime-validated.
 
-Database Operations: Python can integrate with various database systems. It can establish database connections and manipulate data.
+## Curriculum
 
-Big Data Processing: Python is capable of processing and analyzing large datasets. Libraries like Pandas and NumPy are frequently used in the field of data science.
+| Lesson | Topic | Source |
+|---|---|---|
+| 1 | Numbers and comments | [Open](001-numbers_type_operations_comment.py) |
+| 2 | Variables | [Open](002-variable.py) |
+| 3 | Data types | [Open](003-data_types.py) |
+| 4 | Strings | [Open](004-strings.py) |
+| 5 | Operators | [Open](005-operator.py) |
+| 6 | Lists | [Open](006-lists.py) |
+| 7 | Tuples | [Open](007-tuples.py) |
+| 8 | Dictionaries | [Open](008-dictionarys.py) |
+| 9 | Sets | [Open](009-sets.py) |
+| 10 | Conditions | [Open](010-conditions.py) |
+| 11 | Loops | [Open](011-Loops.py) |
+| 12 | Functions | [Open](012-functions.py) |
 
-Rapid Prototyping: Python allows for quick coding and testing, facilitating rapid prototyping and development processes.
+## Learning method / Öğrenme yöntemi
 
-Advantages of Python:
+1. Read the lesson / Konuyu oku.
+2. Predict the output / Çıktıyı tahmin et.
+3. Experiment with the code / Kodu değiştirerek dene.
+4. Solve a practice problem / Alıştırma çöz.
 
-Cross-Platform Compatibility: Python can run on different operating systems and platforms, providing portability advantages.
+## Roadmap
 
-Readable Syntax: Python has a clear and readable syntax, easing the learning process for beginners.
+- [x] Fundamentals, collections and control flow notes
+- [ ] Exceptions, modules and file handling
+- [ ] OOP, generators, decorators and type hints
+- [ ] Exercises and mini projects
+- [ ] Automated validation and continuous integration
 
-Rapid Development: Python offers developers the ability for rapid prototyping and development. Its interpretative nature allows code to be executed immediately, speeding up the process.
+## Resources
 
-Extensive Community Support: Python has a large and active user community. This community is valuable for finding solutions to problems and accessing resources.
+- [Official Python tutorial](https://docs.python.org/3/tutorial/)
+- [PEP 8 style guide](https://peps.python.org/pep-0008/)
 
-Python is an open-source, versatile, and user-friendly programming language.
+## Author
 
-TR
-
-Python, basit ve anlaşılır bir sözdizimine sahip, genel amaçlı, yüksek seviyeli bir programlama dilidir. Açık kaynaklı, çeşitli modül ve kütüphanelerle zenginleştirilmiş, çoklu paradigmalı ve geniş bir topluluk tarafından desteklenir.
-
-Python, 1991 yılında Guido van Rossum tarafından geliştirilen ve popülerleşen bir programlama dilidir. Web geliştirme, yazılım geliştirme, matematik ve sistem komut dosyaları gibi çeşitli alanlarda kullanılmaktadır.
-
-Python'un Kullanım Alanları:
-
-Web Geliştirme (Sunucu Tarafı): Python, web uygulamaları oluşturmak için kullanılabilir. Django ve Flask gibi çerçeveler, web geliştirme sürecini hızlandırmak ve organize etmek için kullanılan araçlardır.
-
-Yazılım Geliştirme: Python, genel amaçlı bir dil olduğu için birçok yazılım geliştirme projesinde kullanılır. Python'un açık kaynaklı doğası, birçok geliştiricinin katkıda bulunmasına ve kütüphanelerin oluşturulmasına olanak tanır.
-
-Matematik: Python, matematiksel hesaplamalar için kullanılabilir. Bilimsel hesaplamalar, veri analizi ve makine öğrenimi gibi alanlarda sıkça tercih edilir.
-
-Sistem Komut Dosyaları: Python, sistem yönetimi görevleri için de kullanılabilir. Otomasyon skriptleri yazmak veya sistem düzenlemeleri yapmak için tercih edilir.
-
-Python'un Yetenekleri:
-
-Web Uygulamaları Oluşturma: Python, web uygulamaları geliştirmek için kullanılan güçlü çerçevelere sahiptir. Django, büyük ve karmaşık web uygulamaları için ideal bir çözümdür.
-
-Veritabanı İşlemleri: Python, farklı veritabanı sistemleriyle entegre olabilir. Veritabanı bağlantıları kurabilir, veri okuyabilir ve değiştirebilir.
-
-Büyük Veri İşleme: Python, büyük veri setlerini işleme ve analiz etme yeteneğine sahiptir. Pandas ve NumPy gibi kütüphaneler, veri bilimi alanında sıkça kullanılır.
-
-Hızlı Prototipleme: Python, kodun hızlı bir şekilde yazılmasına ve test edilmesine olanak tanır. Bu özellik, hızlı prototipleme ve geliştirme süreçlerinde avantaj sağlar.
-
-Python'un Avantajları:
-
-Çeşitli Platformlarda Çalışma: Python, farklı işletim sistemlerinde ve platformlarda çalışabilir, bu da taşınabilirlik açısından avantaj sağlar.
-
-Okunabilir Sözdizimi: Python, anlaşılır ve okunabilir bir sözdizimine sahiptir. Bu özellik, yeni başlayanlar için öğrenme sürecini kolaylaştırır.
-
-Hızlı Geliştirme: Python, geliştiricilere hızlı prototipleme ve geliştirme imkanı sunar. İnterpretatif bir dil olduğu için kodun hemen çalıştırılabilir olması, bu süreci hızlandırır.
-
-Geniş Topluluk Desteği: Python, büyük ve aktif bir kullanıcı topluluğuna sahiptir. Bu topluluk, sorunlara çözüm bulma ve kaynaklara erişim konusunda yardımcı olabilir.
-
-Python, açık kaynaklı, çok yönlü ve kullanımı kolay bir programlama dilidir.
-
-
-
-
-
-
+[Ercüment Çavuşoğlu](https://github.com/cavusogluercument)
