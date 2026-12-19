@@ -50,7 +50,7 @@ print(names[2])  # Deli
 
 #! LIST: It is used to store multiple items in a single variable.
 #? - Denoted by []
-#  - Ordered (means that the elements have a specific order and this order will not change.)
+#  - Ordered (items have positions; mutations can change their order.)
 #? - Elements are repeatable: ["a","b","a","a"]
 #  - Elements can be changed (After the list is created, we can modify, add and remove items in the list.)
 #? - Different data types can be in the same list: [str, int, bool, float, tuple, set, dictionary]
@@ -247,3 +247,9 @@ list_13 = ["apple", "banana", "cherry"]
 list_14 = ("kiwi", "orange")
 list_13.extend(list_14)
 print(list_13)  # ['apple', 'banana', 'cherry', 'kiwi', 'orange']
+
+# copy() creates a shallow copy / Sığ kopya oluşturur.
+original = [1, 2]
+copied = original.copy()
+copied.append(3)
+print(original, copied)
