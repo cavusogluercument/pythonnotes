@@ -1,9 +1,9 @@
 
-#! İki tip sayı türü vardır.
+#! Python'da üç temel sayısal tür vardır: int, float ve complex.
 #? 1- Integer (int) = Tam sayıları ifade eder.
 #  2- Float (float) = Ondalıklı sayıları ifade eder.
 
-#! There are two types of numbers.
+#! Python has three basic numeric types: int, float and complex.
 #? 1- Integer (int) = Expresses integers.
 #  2- Float (float) = Expresses decimal numbers.
 
@@ -36,9 +36,9 @@ type(3.0)  # <class 'float'>
 #? // : Complete Division
 
 #! Not: Bölme işleminin sonucu her zaman float.
-#! Not: İşlem önceliği parantez, bölme, çarpma, toplama, çıkarmadır.
+#! Not: İşlem önceliği: parantez, üs, çarpma/bölme/mod/tam bölme, toplama/çıkarma.
 #! Note: The result of division is always float.
-#! Note: Operation priority is parentheses, division, multiplication, addition, subtraction.
+#! Note: Precedence: parentheses, exponentiation, multiplication/division/modulo/floor division, addition/subtraction.
 
 3 + 3  # 6 type(3 + 3) <class 'int'> 
 3.0 + 3  # 6.0 type(3.0 + 3) <class 'float'>
@@ -53,8 +53,8 @@ type(3.0)  # <class 'float'>
 10 // 3 # 3 type(10 // 3) <class 'int'>
 10.0 // 3  # 3.0 type(10.0 // 3) <class 'float'>
 
-#! Not: Bir işlemde herhangi bir sayının türü float ise, işlemin sonucu her zaman float olacaktır.
-#! Note: If the type of any number is float in an operation, the result of the operation will always be float.
+#! Not: int ve float arasındaki temel aritmetik işlemler genellikle float sonuç verir.
+#! Note: Basic arithmetic between int and float generally returns float.
 
 
 #! Yorum Satırı:
@@ -72,3 +72,8 @@ print("Hello World!!!")  # print bir fonksiyondur. Eğer ekrana bir değer bast�
 - End-of-line comments must have 2 spaces before the # sign and 1 space after the # sign.
 - If we want to comment a very long article, we should add 3 "" signs at the beginning and at the end.
 """
+
+# Triple-quoted strings are string literals, not comments.
+# Üç tırnaklı ifadeler yorum değil, string literalidir.
+print(type(2 + 3j))
+print(10 // 3, 10 % 3, 2 ** 3)
