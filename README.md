@@ -8,6 +8,30 @@ An open-source Python learning platform by Ercüment Çavuşoğlu, combining 30 
 
 **[Launch Python Notes Academy](https://cavusogluercument.github.io/pythonnotes/)**
 
+## Python Quest / Python Macerası
+
+**[Play Python Quest / Oyunu başlat](https://cavusogluercument.github.io/pythonnotes/quest.html)**
+
+A bilingual, browser-based gamified learning experience built on the original Python Notes curriculum. / Orijinal Python Notes müfredatına dayanan çift dilli, tarayıcı tabanlı oyunlaştırılmış eğitim deneyimi.
+
+| Module / Modül | Scope / Kapsam |
+|---|---|
+| [Quest](docs/quest.html) | 30 missions across six worlds / Altı dünyada 30 görev |
+| [Training](docs/training.html) | 30 output prediction lessons / 30 çıktı tahmin dersi |
+| [Arena](docs/arena.html) | 9 bug, puzzle and boss tasks / 9 arena görevi |
+| [Code Battle](docs/battle.html) | 6 coding missions / 6 kod görevi |
+| [Adaptive](docs/adaptive.html) | 12 questions, three difficulty levels / 12 soru, üç zorluk |
+| [Time Attack](docs/time-attack.html) | 12 questions, timed and untimed / 12 soru, süreli ve süresiz |
+| [Project Builder](docs/project-builder.html) | 8 function-building tasks / 8 fonksiyon geliştirme görevi |
+| [Daily Quest](docs/daily.html) | Daily practice and spaced review / Günlük pratik ve aralıklı tekrar |
+| [Profile](docs/profile.html) | XP, avatars and achievements / XP, karakterler ve başarılar |
+| [Shop](docs/shop.html) | Virtual cosmetic rewards / Sanal görsel ödüller |
+| [Academies](docs/academies.html) | Eight specialization roadmaps / Sekiz uzmanlık yol haritası |
+
+### Release status / Sürüm durumu
+
+Python Quest is a development preview, not a validated v3.0.0 release. Progress is browser-local; no online accounts or real-money purchases. Specialization roadmaps are not full courses. New game modules still require end-to-end validation. / Python Quest geliştirme ön izlemesidir; doğrulanmış v3.0.0 sürümü değildir. İlerleme tarayıcıda saklanır; çevrim içi hesap veya gerçek para ödemesi yoktur. Uzmanlık yolları tam kurs değildir. Yeni oyun modüllerinin uçtan uca testleri gereklidir.
+
 ## Platform features
 
 | Feature | Scope |
@@ -104,7 +128,7 @@ Read the [30-lesson study guide](docs/LESSON_GUIDE.md) for learning outcomes, ex
 
 Open the [Python Notes Academy](https://cavusogluercument.github.io/pythonnotes/) for searchable lessons, code previews, progress tracking and a 50-question quiz. GitHub Pages must be configured to publish from the `main` branch `/docs` folder.
 
-## Academy screenshots
+## Earlier Academy screenshots (v2 era; not current Quest UI)
 
 ### Desktop
 ![Python Notes Academy desktop screenshot](screenshots/academy-desktop.png)
