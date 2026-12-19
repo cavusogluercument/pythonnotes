@@ -91,12 +91,12 @@ Open the [Python Notes Academy](https://cavusogluercument.github.io/pythonnotes/
 
 ## Academy screenshots
 
-The screenshot workflow captures the live GitHub Pages site at desktop and mobile viewport sizes and commits the PNG files here:
+### Desktop
+![Python Notes Academy desktop screenshot](screenshots/academy-desktop.png)
 
-- [Desktop screenshot](screenshots/academy-desktop.png)
-- [Mobile screenshot](screenshots/academy-mobile.png)
+### Mobile
+![Python Notes Academy mobile screenshot](screenshots/academy-mobile.png)
 
-Screenshots are refreshed automatically after changes under `docs/` once GitHub Pages has deployed.
 
 ## Practice and projects
 
