@@ -30,7 +30,7 @@ A bilingual, browser-based gamified learning experience built on the original Py
 
 ### Release status / Sürüm durumu
 
-Python Quest is a development preview, not a validated v3.0.0 release. Progress is browser-local; no online accounts or real-money purchases. Specialization roadmaps are not full courses. New game modules still require end-to-end validation. / Python Quest geliştirme ön izlemesidir; doğrulanmış v3.0.0 sürümü değildir. İlerleme tarayıcıda saklanır; çevrim içi hesap veya gerçek para ödemesi yoktur. Uzmanlık yolları tam kurs değildir. Yeni oyun modüllerinin uçtan uca testleri gereklidir.
+Latest GitHub Actions validation: Python CI, Academy browser tests and GitHub Pages deployment all passed on commit `5c0fc89`. The browser suite covers core Quest navigation, mission persistence, adaptive/time-attack interfaces, academy/shop/profile pages and key Academy flows. This is not exhaustive validation of every gameplay path. Progress remains browser-local; there are no online accounts or real-money purchases. Specialization roadmaps are learning plans, not complete specialist courses. / En son GitHub Actions doğrulaması: Python CI, Academy tarayıcı testleri ve GitHub Pages dağıtımı `5c0fc89` commit'inde başarılı. Tarayıcı testleri temel Quest gezinmesini, görev ilerlemesinin kaydını, adaptif/süreli oyun arayüzlerini, akademi/mağaza/profil sayfalarını ve temel Akademi akışlarını kapsar. Bu, tüm oyun yollarının eksiksiz doğrulandığı anlamına gelmez. İlerleme tarayıcıda saklanır; çevrim içi hesap ve gerçek para ödemesi yoktur. Uzmanlık akademileri tam uzmanlık kursları değil, öğrenme yol haritalarıdır.
 
 ## Platform features
 
