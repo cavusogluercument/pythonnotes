@@ -78,3 +78,9 @@ else:
 z = input('x = 2, Y/n: ')
 x = 2 if z == 'Y' else 0
 print(x)  
+
+
+# Prefer chained comparisons / Zincirleme karşılaştırma.
+score = 75
+if 0 <= score <= 100:
+    print('Valid score')
