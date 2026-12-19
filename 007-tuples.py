@@ -100,3 +100,7 @@ print(tuple_2_count2)  # 0
 tuple_3 = (1, 8, 40, "pro", ("1","one"))
 tuple_3_index = tuple_3.index(("1","one"))
 print(tuple_3_index)  # 4
+
+# A single-item tuple requires a comma / Tek elemanlı tuple virgül gerektirir.
+print(type((1,)))
+# Tuple slots cannot be reassigned, but contained mutable objects can change.
