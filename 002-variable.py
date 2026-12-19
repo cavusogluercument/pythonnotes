@@ -41,7 +41,7 @@ number = 1  # ==> ✔️
 
 # 1 = b ==> ✖️
 
-# İstanbul = 34 ==> ✖️
+# İstanbul = 34  # Valid Unicode identifier; ASCII names are often preferred.
 
 # number two = 2 ==> ✖️
 
@@ -76,7 +76,7 @@ print(x)  # Python is awesome
 x = "Python"
 y = "is"
 z = "awesome"
-print(x, y, z)  # Python is 100
+print(x, y, z)  # Python is awesome
 
 #? Birden fazla değişkenin çıktısını almak için operatörü de kullanabilirsiniz +: | You can also use the + operator to output multiple variables:
 x = "Python "
