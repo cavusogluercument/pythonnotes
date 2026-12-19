@@ -219,7 +219,7 @@ print(j)  # {}
 
 #! Kimlik operatörü (Identity operator):
 # İki değeri karşılaştırmak için kullanılan bir karşılaştırma operatörüdür. Bu operatör, karşılaştırılan iki değerin tamamen aynı olup olmadığını kontrol eder.
-# It is a comparison operator used to compare two values. This operator checks if the two values being compared are exactly the same.
+# Identity operators check whether references point to the same object, not whether values are equal.
 
 num1 = 10
 num2 = 10
@@ -240,3 +240,10 @@ print("banana" in x)  # True
 print("pear" in x)  # False
 print("salad" not in x)  # True
 print("banena" not in x)  # False
+
+
+# Use == for value equality and is for object identity.
+first = [1, 2]
+second = [1, 2]
+print(first == second)  # True
+print(first is second)  # False
