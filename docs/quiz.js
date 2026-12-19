@@ -50,6 +50,7 @@ const questions=[
   ["Which file commonly lists Python dependencies?","Python bağımlılıkları genellikle hangi dosyada listelenir?",["requirements.txt","index.html","README.png"],0],
   ["What does CI commonly automate?","CI genellikle neyi otomatikleştirir?",["Build and tests","User passwords","Monitor brightness"],0]
 ];
+const quiz=document.querySelector('#quiz');
 let page=0;const pageSize=5;const answers={};const result=document.querySelector('#quiz-result');
 function tr(){return typeof turkish!=='undefined'&&turkish}
 function renderQuiz(){quiz.replaceChildren();const start=page*pageSize;const shown=questions.slice(start,start+pageSize);shown.forEach(([en,local,options],offset)=>{const i=start+offset;const field=document.createElement('fieldset');const legend=document.createElement('legend');legend.textContent=(i+1)+'. '+(tr()?local:en);field.append(legend);options.forEach((option,k)=>{const label=document.createElement('label');const input=document.createElement('input');input.type='radio';input.name='q'+i;input.value=k;input.checked=answers[i]===k;input.style.cssText='display:inline;width:auto;margin:8px';input.addEventListener('change',()=>answers[i]=k);label.append(input,option);field.append(label)});quiz.append(field)});
