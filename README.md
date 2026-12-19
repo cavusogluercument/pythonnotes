@@ -41,6 +41,13 @@ Python 3.12 is the recommended learning environment. Read each lesson before exe
 | 11 | Loops | [Open](011-Loops.py) |
 | 12 | Functions | [Open](012-functions.py) |
 
+| 13 | Exceptions | [Open](013-exceptions.py) |
+| 14 | File handling | [Open](014-file_handling.py) |
+| 15 | Modules | [Open](015-modules.py) |
+| 16 | OOP | [Open](016-oop.py) |
+| 17 | Generators | [Open](017-generators.py) |
+| 18 | Decorators | [Open](018-decorators.py) |
+
 ## Learning method / Öğrenme yöntemi
 
 1. Read the lesson / Konuyu oku.
@@ -51,8 +58,9 @@ Python 3.12 is the recommended learning environment. Read each lesson before exe
 ## Roadmap
 
 - [x] Fundamentals, collections and control flow notes
-- [ ] Exceptions, modules and file handling
-- [ ] OOP, generators, decorators and type hints
+- [x] Exceptions, modules and file handling examples
+- [x] OOP, generators and decorators examples
+- [ ] Dedicated type hints lesson
 - [ ] Exercises and mini projects
 - [ ] Automated validation and continuous integration
 
