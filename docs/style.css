@@ -16,3 +16,5 @@ header,main,footer{width:min(100% - 32px,1050px);padding:20px 0}
 button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 @media(max-width:800px){#lessons{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding:24px}}
 @media(max-width:480px){header,main,footer{width:calc(100% - 24px);padding:12px 0}header{gap:10px;align-items:flex-start}header button{font-size:13px;padding:7px}.hero h1{font-size:34px}#lessons{grid-template-columns:1fr}.lesson{padding:14px}#quiz fieldset label{display:flex;margin:10px 0}}
+
+.dashboard-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:16px 0}.dashboard-grid .lesson strong{font-size:28px}.muted{opacity:.7;font-size:13px}#exam-history{max-height:320px;overflow:auto}@media(max-width:700px){.dashboard-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
