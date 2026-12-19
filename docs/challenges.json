@@ -1,0 +1,152 @@
+[
+  {
+    "lesson": 1,
+    "topic": "Numbers and arithmetic",
+    "task": "Write an expression that converts Celsius to Fahrenheit."
+  },
+  {
+    "lesson": 2,
+    "topic": "Variables",
+    "task": "Create two variables and swap their values."
+  },
+  {
+    "lesson": 3,
+    "topic": "Data types",
+    "task": "Convert the input string '42' to an integer safely."
+  },
+  {
+    "lesson": 4,
+    "topic": "Strings",
+    "task": "Reverse a string without using a loop."
+  },
+  {
+    "lesson": 5,
+    "topic": "Operators",
+    "task": "Check whether two variables refer to the same object."
+  },
+  {
+    "lesson": 6,
+    "topic": "Lists",
+    "task": "Remove duplicates from a list while preserving order."
+  },
+  {
+    "lesson": 7,
+    "topic": "Tuples",
+    "task": "Create a one-item tuple containing the number 7."
+  },
+  {
+    "lesson": 8,
+    "topic": "Dictionaries",
+    "task": "Read a dictionary key with a default value of zero."
+  },
+  {
+    "lesson": 9,
+    "topic": "Sets",
+    "task": "Find the union of two sets."
+  },
+  {
+    "lesson": 10,
+    "topic": "Conditions",
+    "task": "Write a condition that accepts scores from 0 through 100."
+  },
+  {
+    "lesson": 11,
+    "topic": "Loops",
+    "task": "Print each item with its one-based index."
+  },
+  {
+    "lesson": 12,
+    "topic": "Functions",
+    "task": "Write a function that returns the square of a number."
+  },
+  {
+    "lesson": 13,
+    "topic": "Exceptions",
+    "task": "Catch a ValueError and show a helpful message."
+  },
+  {
+    "lesson": 14,
+    "topic": "File handling",
+    "task": "Read a text file using pathlib and a context manager."
+  },
+  {
+    "lesson": 15,
+    "topic": "Modules",
+    "task": "Import the math module and calculate a square root."
+  },
+  {
+    "lesson": 16,
+    "topic": "OOP",
+    "task": "Create a class with an initializer and one instance method."
+  },
+  {
+    "lesson": 17,
+    "topic": "Generators",
+    "task": "Write a generator that yields the first n integers."
+  },
+  {
+    "lesson": 18,
+    "topic": "Decorators",
+    "task": "Write a decorator that prints a function call message."
+  },
+  {
+    "lesson": 19,
+    "topic": "Comprehensions",
+    "task": "Build a list of squares for even numbers from 0 to 9."
+  },
+  {
+    "lesson": 20,
+    "topic": "Functional tools",
+    "task": "Use map() to convert a list of numeric strings to integers."
+  },
+  {
+    "lesson": 21,
+    "topic": "Type hints",
+    "task": "Annotate a function that accepts two integers and returns an integer."
+  },
+  {
+    "lesson": 22,
+    "topic": "Regular expressions",
+    "task": "Use re.findall() to extract all digit sequences from text."
+  },
+  {
+    "lesson": 23,
+    "topic": "JSON and CSV",
+    "task": "Serialize a dictionary to a JSON string."
+  },
+  {
+    "lesson": 24,
+    "topic": "DateTime",
+    "task": "Create a timezone-aware UTC timestamp."
+  },
+  {
+    "lesson": 25,
+    "topic": "Logging",
+    "task": "Log an informational message using logging."
+  },
+  {
+    "lesson": 26,
+    "topic": "SQLite",
+    "task": "Create a SQLite table and insert a row using placeholders."
+  },
+  {
+    "lesson": 27,
+    "topic": "REST API",
+    "task": "Parse a JSON response from an HTTP request with a timeout."
+  },
+  {
+    "lesson": 28,
+    "topic": "Unit testing",
+    "task": "Write a unittest asserting that 2 + 2 equals 4."
+  },
+  {
+    "lesson": 29,
+    "topic": "Async Python",
+    "task": "Run two coroutines concurrently with asyncio.gather()."
+  },
+  {
+    "lesson": 30,
+    "topic": "Multithreading",
+    "task": "Use ThreadPoolExecutor.map() to process a list of values."
+  }
+]
