@@ -1,3 +1,5 @@
+![Python Notes — Learn. Practice. Build.](assets/banner.svg)
+
 # Python Notes
 
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white) ![Level](https://img.shields.io/badge/level-beginner-blue)
