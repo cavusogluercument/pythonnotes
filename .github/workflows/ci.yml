@@ -23,6 +23,10 @@ jobs:
       - name: Compile all lessons and projects
         run: |
           python -m compileall -q 0{01..30}-*.py exercises projects tests
+      - name: Validate learning portal JavaScript
+        run: |
+          node --check docs/app.js
+          node --check docs/quiz.js
       - name: Run unit tests
         run: python -m unittest discover -s tests -v
       - name: Smoke test modern lessons
