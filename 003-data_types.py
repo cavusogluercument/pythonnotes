@@ -4,41 +4,41 @@
 #? float ---> Ondalıklı Sayı
 #  str ---> "" veya '' içerisine yazılan bütün karakterler
 #? bool ---> True veya False bilgisi
-#  complex ---> a+bj olarak ifade edilen hemen hemen hiç kullanılmaz.
+#  complex ---> a+bj biçiminde; mühendislik ve bilimsel hesaplamalarda kullanılır.
 
 #! Numeric Data Types:
 #  int ---> Integer
 #? float ---> Decimal Number
 #  str ---> All characters typed in "" or ''
 #? bool ---> True or False info
-#  complex ---> Expressed as a+bj is almost never used.
+#  complex ---> Expressed as a+bj; useful in engineering and science.
 
 #! Veri Tiplerine Neden İhtiyaç Duyarız:
 #! Why We Need Data Types:
 
 x = 10
 y = 20
-sum = x + y
-print(sum)  # 30
-print(type(sum))  # int
+total = x + y
+print(total)  # 30
+print(type(total))  # int
 
 #? Bu işlemdeki değişkenin değerlerini kullanıcıdan input ile alalım:
 #? Let's get the values of the variable in this operation with input from the user:
 
 x = input("x: ")  # input 10
 y = input("y: ")  # input 20
-sum = x + y
-print(sum)  # 1020
-print(type(sum))  # <class 'str'>
+total = x + y
+print(total)  # 1020
+print(type(total))  # <class 'str'>
 
 # input ile girilen karakterin tipi her zaman str, data tiplerini tanımlayarak bunu düzeltebiliriz.
 # The type of character entered with the input is always str, we can fix this by defining the data types.
 
 x = int(input("x: "))  # input 10
 y = int(input("y: "))  # input 20
-sum = x + y
-print(sum)  # 30
-print(type(sum))  # <class 'int'>
+total = x + y
+print(total)  # 30
+print(type(total))  # <class 'int'>
 
 #! Python Numaraları
 #? Python'da üç sayısal tür vardır: | There are three numeric types in Python:
@@ -142,7 +142,7 @@ print(type(resault6))  # <class 'str'>
 
 #? float to str
 resault7 = str(weight)
-print(resault7)  # 48.77
+print(resault7)  # 48.7
 print(type(resault7))  # <class 'str'>
 
 #? Rastgele Sayı
@@ -164,7 +164,7 @@ print(random.randrange(1, 10))
 #    Calculate the area and perimeter of the circle given the radius:
 
 radius = float(input('radius:'))
-pi = 3.14
+from math import pi
 area = pi * (radius ** 2)
 circumference = 2 * pi * radius
 print("Circle Area:", area)
