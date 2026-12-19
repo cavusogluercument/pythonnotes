@@ -25,6 +25,7 @@ jobs:
           python -m compileall -q 0{01..30}-*.py exercises projects tests
       - name: Validate learning portal JavaScript
         run: |
+          node --check docs/site.js
           node --check docs/app.js
           node --check docs/quiz.js
           node --check docs/challenges.js
