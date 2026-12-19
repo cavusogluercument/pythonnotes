@@ -2,9 +2,25 @@
 
 # Python Notes
 
-![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white) ![Level](https://img.shields.io/badge/level-beginner-blue)
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white) ![Level](https://img.shields.io/badge/level-beginner%20to%20advanced-blue) [![Python CI](https://github.com/cavusogluercument/pythonnotes/actions/workflows/ci.yml/badge.svg)](https://github.com/cavusogluercument/pythonnotes/actions/workflows/ci.yml) [![Browser tests](https://github.com/cavusogluercument/pythonnotes/actions/workflows/browser-tests.yml/badge.svg)](https://github.com/cavusogluercument/pythonnotes/actions/workflows/browser-tests.yml)
 
-A bilingual collection of Python programming notes and examples by Ercüment Çavuşoğlu.
+An open-source Python learning platform by Ercüment Çavuşoğlu, combining 30 source-code lessons, browser-based practice, assessments and mini projects.
+
+**[Launch Python Notes Academy](https://cavusogluercument.github.io/pythonnotes/)**
+
+## Platform features
+
+| Feature | Scope |
+|---|---|
+| Curriculum | 30 lessons, beginner to advanced |
+| Knowledge checks | 50 quiz questions and a 100-question exam |
+| Practice | 30 coding challenges with automatic test definitions |
+| Playground | Python execution in the browser via Pyodide |
+| Dashboard | Local progress, exam history, six achievements and completion certificate |
+| Projects | Engineering calculator and expense tracker |
+| Quality | Python CI matrix and Playwright browser smoke tests |
+
+[Playground](https://cavusogluercument.github.io/pythonnotes/playground.html) · [Challenges](https://cavusogluercument.github.io/pythonnotes/challenges.html) · [Exam](https://cavusogluercument.github.io/pythonnotes/exam.html) · [Dashboard](https://cavusogluercument.github.io/pythonnotes/dashboard.html)
 
 [English](#english) · [Türkçe](#türkçe) · [Curriculum](#curriculum)
 
@@ -48,13 +64,6 @@ Python 3.12 is the recommended learning environment. Read each lesson before exe
 | 16 | OOP | [Open](016-oop.py) |
 | 17 | Generators | [Open](017-generators.py) |
 | 18 | Decorators | [Open](018-decorators.py) |
-
-| 13 | Exceptions | [Open](013-exceptions.py) |
-| 14 | File handling | [Open](014-file_handling.py) |
-| 15 | Modules | [Open](015-modules.py) |
-| 16 | OOP | [Open](016-oop.py) |
-| 17 | Generators | [Open](017-generators.py) |
-| 18 | Decorators | [Open](018-decorators.py) |
 | 19 | Comprehensions | [Open](019-comprehensions.py) |
 | 20 | Functional tools | [Open](020-functional_tools.py) |
 | 21 | Type hints | [Open](021-type_hints.py) |
@@ -80,10 +89,12 @@ Python 3.12 is the recommended learning environment. Read each lesson before exe
 - [x] Fundamentals, collections and control flow notes
 - [x] Exceptions, modules and file handling examples
 - [x] OOP, generators and decorators examples
-- [ ] Dedicated type hints lesson
+- [x] Dedicated type hints lesson
 - [x] Initial exercises and mini projects
 - [x] CI configuration and initial unit tests
-- [ ] Review legacy lessons and confirm CI results
+- [x] Browser playground, assessments and student dashboard
+- [x] Browser smoke test workflow
+- [ ] Full runtime review of legacy lessons and all browser grading scenarios
 
 ## Lesson guide
 
@@ -115,7 +126,19 @@ python -m unittest discover -s tests -v
 
 [![Python CI](https://github.com/cavusogluercument/pythonnotes/actions/workflows/ci.yml/badge.svg)](https://github.com/cavusogluercument/pythonnotes/actions/workflows/ci.yml)
 
-CI targets Python 3.10–3.13 for lessons 013–030, mini projects and exercise tests. Legacy lessons 001–012 are excluded pending review.
+CI compiles all 30 lessons on Python 3.10–3.13 and smoke-tests lessons 013–030 and mini projects. Lessons 001–012 are not fully runtime-validated. Browser smoke tests cover navigation and progress tracking; full Pyodide execution coverage remains a work in progress.
+
+### Run the portal locally
+
+```bash
+python -m http.server 8000 --directory docs
+```
+
+Open `http://localhost:8000`. Pyodide and syntax highlighting use external CDNs. Progress and exam results are stored locally in the browser, without account synchronization. Certificates are self-reported and not accredited.
+
+## License
+
+[MIT](LICENSE)
 
 ## Resources
 
