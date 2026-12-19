@@ -85,6 +85,10 @@ Python 3.12 is the recommended learning environment. Read each lesson before exe
 - [x] CI configuration and initial unit tests
 - [ ] Review legacy lessons and confirm CI results
 
+## Lesson guide
+
+Read the [30-lesson study guide](docs/LESSON_GUIDE.md) for learning outcomes, execution notes and a suggested study routine.
+
 ## Learning portal
 
 Open the [Python Notes Academy](https://cavusogluercument.github.io/pythonnotes/) for searchable lessons, code previews, progress tracking and a 50-question quiz. GitHub Pages must be configured to publish from the `main` branch `/docs` folder.
