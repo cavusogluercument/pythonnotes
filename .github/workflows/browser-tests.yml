@@ -23,3 +23,12 @@ jobs:
           node scripts/quest-smoke.cjs
           node scripts/browser-smoke.cjs
           node scripts/browser-runtime.cjs
+
+      - name: Upload browser screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: python-quest-browser-screenshots
+          path: artifacts/screenshots/
+          if-no-files-found: warn
+          retention-days: 30
