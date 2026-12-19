@@ -26,6 +26,9 @@ jobs:
       - name: Validate learning portal JavaScript
         run: |
           node --check docs/site.js
+          node --check docs/quest.js
+          node --check docs/arena.js
+          node --check docs/learning-path.js
           node --check docs/app.js
           node --check docs/quiz.js
           node --check docs/challenges.js
