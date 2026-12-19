@@ -113,6 +113,18 @@ Open the [Python Notes Academy](https://cavusogluercument.github.io/pythonnotes/
 ![Python Notes Academy mobile screenshot](screenshots/academy-mobile.png)
 
 
+### Coding challenges
+![Coding challenges](screenshots/challenges.png)
+
+### Python playground
+![Python playground](screenshots/playground.png)
+
+### Mastery exam
+![Mastery exam](screenshots/exam.png)
+
+### Student dashboard
+![Student dashboard](screenshots/dashboard.png)
+
 ## Practice and projects
 
 - [Exercises](exercises/README.md) and [reference solutions](exercises/solutions.py)
