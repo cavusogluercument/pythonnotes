@@ -79,8 +79,24 @@ Python 3.12 is the recommended learning environment. Read each lesson before exe
 - [x] Exceptions, modules and file handling examples
 - [x] OOP, generators and decorators examples
 - [ ] Dedicated type hints lesson
-- [ ] Exercises and mini projects
-- [ ] Automated validation and continuous integration
+- [x] Initial exercises and mini projects
+- [x] CI configuration and initial unit tests
+- [ ] Review legacy lessons and confirm CI results
+
+## Practice and projects
+
+- [Exercises](exercises/README.md) and [reference solutions](exercises/solutions.py)
+- [Mini projects](projects/README.md)
+
+## Validation
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+[![Python CI](https://github.com/cavusogluercument/pythonnotes/actions/workflows/ci.yml/badge.svg)](https://github.com/cavusogluercument/pythonnotes/actions/workflows/ci.yml)
+
+CI targets Python 3.10–3.13 for lessons 013–030, mini projects and exercise tests. Legacy lessons 001–012 are excluded pending review.
 
 ## Resources
 
