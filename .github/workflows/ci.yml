@@ -27,6 +27,8 @@ jobs:
         run: |
           node --check docs/app.js
           node --check docs/quiz.js
+          node --check docs/challenges.js
+          node --check docs/playground.js
       - name: Run unit tests
         run: python -m unittest discover -s tests -v
       - name: Smoke test modern lessons
